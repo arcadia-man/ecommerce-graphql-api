@@ -1,7 +1,7 @@
 {
-  "name": "minicaratlane",
+  "name": "ecommerce-graphql-api",
   "version": "1.0.0",
-  "description": "A project for mini caratlane to learn graphql indus etc",
+  "description": "GraphQL backend for a mini e-commerce platform — schema design, role-based access control, and multi-entity resolvers.",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
